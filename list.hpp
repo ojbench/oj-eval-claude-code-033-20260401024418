@@ -77,7 +77,7 @@ class list {
         tail->prev = head;
 
         for (Node* curr = other.head->next; curr != other.tail; curr = curr->next) {
-            push_back(*(curr->data));
+            push_back(*(curr->data()));
         }
     }
 
@@ -86,7 +86,7 @@ class list {
 
         clear();
         for (Node* curr = other.head->next; curr != other.tail; curr = curr->next) {
-            push_back(*(curr->data));
+            push_back(*(curr->data()));
         }
         return *this;
     }
